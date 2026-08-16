@@ -1,4 +1,4 @@
-# Hey, Imran Khalid - SEO Specialist 👋
+# Hey, Imran Khalid - SEO and GEO Specialist 👋
 
 ### I help businesses become the obvious choice on Google, AI Search, and Maps, turning visibility into qualified leads.
 
