@@ -1,10 +1,8 @@
 # Hey, I'm Imran Khalid 👋
 
-### SEO & Generative Engine Optimization (GEO) Specialist
+### Technical SEO Manager & GEO Strategist |  Rank on Google ( GBPs and SERP) & AI Search (LLMs - ChatGPT & Gemini) | Scaling Multi-Location Leads ($2.3M+ Revenue Impact)
 
-Website [LinkedIn](https://www.linkedin.com/in/imran-khalid-local-seo-ghl-meets-seo/) [Calendly](https://calendly.com/imran-khalid-marketing/1-1-call) Email
-
----
+Website [LinkedIn](https://www.linkedin.com/in/imran-khalid-seo-and-geo/) [Calendly](https://calendly.com/imran-khalid-marketing/1-1-call) Email
 
 > **"I help businesses become the obvious choice on Google, AI Search, and Maps, turning visibility into qualified leads."**
 
@@ -104,7 +102,7 @@ Every campaign is built around tangible business outcomes rather than vanity met
 ## 🌐 Connect & Portfolio
 
 * 🔗 **Case Studies & Portfolio:** [imrankhalid.site](https://imrankhalid.site)  
-* 💼 **LinkedIn:** [Imran Khalid](https://www.linkedin.com/in/imran-khalid-local-seo-ghl-meets-seo/)  
+* 💼 **LinkedIn:** [Imran Khalid](https://www.linkedin.com/in/imran-khalid-seo-and-geo/)  
 * 📅 **Strategy Session:** [Book a Call on Calendly](https://calendly.com/imran-khalid-marketing/1-1-call)  
 * ✉️ **Direct Email:** [imrankhalid3369@gmail.com](mailto:imrankhalid3369@gmail.com)
 
